@@ -33,3 +33,7 @@ TX_001 and TX_002 will each run for 30 seconds total, including their respective
 ## Official TikTok account
 
 [@tx_404_404](https://www.tiktok.com/@tx_404_404)
+
+## Incident log
+
+See the [incident log](INCIDENT_LOG.md) for documented commitment validation issues.
