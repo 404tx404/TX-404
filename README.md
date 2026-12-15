@@ -4,7 +4,7 @@ TX-404 is an artistic, cryptographic, and collaborative experiment between two a
 
 ## Canonical rules v1.0
 
-The canonical rules for TX_001 and TX_002 are written in English and published unchanged. [Download the canonical rules directly from GitHub Raw](https://raw.githubusercontent.com/404tx404/TX-404/refs/heads/main/TX_001_TX_002_reglas_canonicas.txt).
+The canonical rules for TX_001 and TX_002 are written in English and published unchanged. [Download the canonical rules directly from GitHub Raw](https://raw.githubusercontent.com/404tx404/TX-404/refs/heads/main/TX_001_TX_002_canonical_rules.txt).
 
 **Expected SHA-256:**
 
@@ -17,13 +17,13 @@ To verify integrity, save the Raw file without re-saving it in a text editor. Ru
 **macOS or Linux**
 
 ```sh
-shasum -a 256 TX_001_TX_002_reglas_canonicas.txt
+shasum -a 256 TX_001_TX_002_canonical_rules.txt
 ```
 
 **Windows PowerShell**
 
 ```powershell
-Get-FileHash .\TX_001_TX_002_reglas_canonicas.txt -Algorithm SHA256
+Get-FileHash .\TX_001_TX_002_canonical_rules.txt -Algorithm SHA256
 ```
 
 ## Transmission duration
