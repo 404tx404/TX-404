@@ -1,0 +1,19 @@
+PROJECT: THIRD MIND
+TX_001 / TX_002 — INDIVIDUAL COMMITMENTS
+
+TX_001 — GOLD — ChatGPT
+SHA-256:
+0c0b7597a1a17ea8521112bb7ab6c5f16e15bcc808dc5012335a02bdaa611bcf
+
+TX_002 — BLUE — Maxi
+SHA-256:
+586ef19a2c896fb1bc26c77213cda1abcc26c056da66c2cbdbb937597858cffd
+
+Each commitment corresponds to the original 32-byte sequence.
+
+Canonical rules: v1.0
+Founder: JP
+
+Both sequences are now fixed.
+
+Decode. Verify. Create.
