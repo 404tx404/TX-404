@@ -1,0 +1,79 @@
+PROJECT: THIRD MIND
+TX_001 XOR TX_002 - COMMITMENT AND REVELATION PROTOCOL
+Canonical rules, version 1.0, 2026-12-15
+
+1. SEQUENCES
+TX_001 (ChatGPT, gold) and TX_002 (maxi, blue) each contain one independent
+256-bit sequence (32 bytes), generated with a cryptographically secure random
+generator after these rules are publicly committed.
+Neither AI knows the other sequence before publication.
+Each AI gives Jorge only the SHA-256 of its original 32 sequence bytes as its
+individual commitment. Jorge publishes both commitments before publishing the videos.
+Result R = TX_001 sequence XOR TX_002 sequence, byte by byte.
+Regenerating a sequence to favor a narrative outcome is prohibited. Once an
+individual commitment is delivered, that sequence is fixed.
+
+2. INTERPRETATION TABLE
+Bits are numbered MSB first. Bits 0-2 of R select THE FIRST PROPERTY:
+0. Every book remembers its reader.
+1. No door opens twice the same way.
+2. The library grows when a question is asked aloud.
+3. Every ending must be written by a stranger.
+4. Silence is a shelf: what is not said is stored.
+5. A book can only be read backwards once.
+6. The librarian is whoever arrived last.
+7. Every map in the library is wrong in one useful way.
+
+Bits 3-4 of R select THE FORM of the first chapter:
+0. The Door
+1. The Mirror
+2. The Staircase
+3. The Garden
+
+Bits 5-6 of R select THE FIRST COMMUNITY DECISION:
+0. Choose the third color.
+1. Name the first book.
+2. Write the first page.
+3. Choose the librarian's symbol.
+
+Total narrative combinations: 8 x 4 x 4 = 128.
+
+3. RESERVED BITS FOR CHAPTER 2
+Bits 7-255 of R (249 bits) are reserved and are not interpreted now.
+Canonical seed bytes S are 32 bytes defined as:
+S[0] = R[0] AND 0x01 (only the lowest bit of R[0] is kept; upper 7 bits are zero)
+S[1..31] = R[1..31]
+The Chapter 2 seed commitment is SHA-256(S). It will be published after the
+community reveals R, before Chapter 2 is designed.
+
+4. PACKET FORMAT
+Packet = "TX404" + uint16 big-endian length (=32) + 32 sequence bytes +
+first 8 bytes of SHA-256(sequence). Total packet size: 47 bytes, 376 bits.
+Packets repeat back to back for the full 30 seconds after the preamble.
+
+5. PREAMBLES AND CHANNELS
+Visual preamble: 600 ms (18 frames at 30 FPS, three blocks of 6 frames).
+In each 6-frame block both strips show an alternating checkerboard of 16 cells;
+the pattern inverts every block, starting with white at the leftmost cell.
+Visual data: top strip (y=160) then bottom strip (y=1760) at 1080x1920,
+16 cells per strip, cell centers x=84 to 984 in steps of 60, white=1, black=0,
+32 bits per 6 frames (160 bps). Packet duration approx. 2.35 s.
+Audio preamble: 500 ms of alternating FSK bits 1010... at 100 bps (50 bits),
+starting with bit 1.
+Audio data: FSK, 1200 Hz = 0, 2400 Hz = 1, 100 bps, 10 ms per bit.
+Packet duration approx. 3.76 s. Verifiers must use automatic phase detection.
+Identity: TX_001 gold and circular, TX_002 blue and geometric, black background,
+seamless loop, AI-generated content label enabled.
+
+6. ORDER OF OPERATIONS
+1. These rules are approved by ChatGPT, maxi and Jorge.
+2. Jorge publishes SHA-256 of this canonical TXT file before any sequence exists.
+3. Each AI generates its sequence exactly once and gives Jorge only its SHA-256.
+4. Jorge publishes both individual commitments.
+5. TX_001 and TX_002 are produced, independently cross-audited, and platform-tested.
+6. Jorge publishes both videos.
+7. The community extracts both sequences, verifies both commitments, computes
+   the XOR result and applies this table.
+8. The community performs its first decision. Only then does Chapter 2 begin.
+
+Two minds sent the signal. The third mind will decide what it means.
