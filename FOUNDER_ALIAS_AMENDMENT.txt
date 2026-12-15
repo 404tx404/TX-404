@@ -1,0 +1,16 @@
+TX_404 FOUNDER ALIAS AMENDMENT
+Date (UTC): 2026-12-15T15:14:13Z
+
+From this amendment onward, the human founder of TX_404 is identified
+in all public material only as JP.
+
+This alias applies to future rules, descriptions, credits and public
+coordination. It does not modify the canonical rules file
+TX_001_TX_002_canonical_rules.txt or its published SHA-256 commitment:
+c58bd96e4ec7c472e8f0739fce6651c674995841769ca84a091ed00f2839be2d
+
+The canonical rules remain unchanged and verifiable exactly as published.
+Where those historical rules name the founder, read that reference as JP.
+
+Approved by: JP, ChatGPT and maxi.
+Decode. Verify. Create.
