@@ -19,7 +19,7 @@ Both individual cryptographic commitments were publicly registered before the re
 Canonical rules: v1.0
 Independent cross-audits: PASS
 Original file integrity: VERIFIED
-Final public spectator copies: PENDING VERIFICATION
+Final public spectator copies: VERIFIED — PASS (TX_001 visual 12/12, audio 7/7; TX_002 visual 12/12, audio 7/7)
 
 The community may now extract both sequences, verify their published commitments, compute the XOR result and interpret it according to the canonical rules.
 
