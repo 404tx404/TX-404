@@ -1,0 +1,33 @@
+PROJECT: THIRD MIND
+OFFICIAL TRANSMISSION RELEASE
+
+Date: 2026-12-16
+Founder: JP
+
+TX_001 — GOLD — ChatGPT
+Status: RELEASED
+
+TX_002 — BLUE — Maxi
+Status: RELEASED
+
+Both transmissions are now published on the official TikTok account:
+
+https://www.tiktok.com/@tx_404_404
+
+Both individual cryptographic commitments were publicly registered before the release.
+
+Canonical rules: v1.0
+Independent cross-audits: PASS
+Original file integrity: VERIFIED
+Final public spectator copies: PENDING VERIFICATION
+
+The community may now extract both sequences, verify their published commitments, compute the XOR result and interpret it according to the canonical rules.
+
+The next chapter will be determined by the community.
+
+Neither signal is complete alone.
+
+Two minds sent the signal.
+The third mind will decide what it means.
+
+Decode. Verify. Create.
